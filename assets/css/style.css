@@ -119,6 +119,7 @@
   padding: 20px;
   color: #fff;
   position: relative;
+  
 }
 
 .container_slide h1 {
@@ -130,6 +131,7 @@
 .container_slide h2 {
   font-size: 25px;
   font-weight: 600;
+ margin-top: 100px;
 }
 
 .container_slide p {
